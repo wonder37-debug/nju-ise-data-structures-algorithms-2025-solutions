@@ -1,0 +1,6 @@
+add_executable(04heap 二叉堆.cpp)
+add_executable(04HeapSort 堆排序.cpp)
+add_executable(04MinHeap HW-MinHeap.cpp)
+add_executable(04PrimitiveDatabase HW-原始数据库.cpp)
+add_executable(04skyline-2 HW-都市天际线2.cpp)
+add_executable(04skyline-3 HW-都市天际线3.cpp)

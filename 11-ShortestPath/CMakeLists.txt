@@ -1,0 +1,6 @@
+add_executable(11-TransitiveClosure HW-传递闭包.cpp)
+add_executable(11-CardGame HW-卡牌游戏.cpp)
+add_executable(11-rush HW-冲刺.cpp)
+add_executable(11-switch HW-开关.cpp)
+add_executable(11-city 阈值距离内邻居最少的城市.cpp)
+add_executable(11-dijkstra dijkstra算法.cpp)

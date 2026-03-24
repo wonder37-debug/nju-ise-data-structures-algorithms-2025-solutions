@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.29)
+project(2026_fall_Algorithm)
+
+set(CMAKE_CXX_STANDARD 20)
+
+add_executable(main main.cpp)
+add_executable(test test.cpp)
+
+add_subdirectory(01-preview)
+add_subdirectory(02-dataSructure)
+add_subdirectory(03-DivideandConquer)
+add_subdirectory(04-heap)
+add_subdirectory(05-Sort)
+add_subdirectory(06-QuickselectAndTree)
+add_subdirectory(07-SearchTreesAndHashTables)
+add_subdirectory(08-DisjointSet)
+add_subdirectory(09-Graph)
+add_subdirectory(10-GraphApplicationsAndSpanningTrees)
+add_subdirectory(11-ShortestPath)
+add_subdirectory(12-GreedyAlgorithm)
+add_subdirectory(13-DynamicProgramming)

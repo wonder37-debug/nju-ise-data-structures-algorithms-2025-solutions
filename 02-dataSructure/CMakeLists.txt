@@ -1,0 +1,6 @@
+add_executable(02sequence 顺序表.cpp)
+add_executable(02chain 链表.cpp)
+add_executable(02airline HW-民航塔台.cpp)
+add_executable(02odd HW-奇怪的计算机.cpp)
+add_executable(02SequenceProcessing HW-数列处理.cpp)
+add_executable(02skyline HW-都市天际线1.cpp)
