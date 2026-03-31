@@ -11,17 +11,16 @@ vector<int> right_child;
 vector<ll> weight;
 
 ll dfs(int u) {
-    if(u==0) {
+    if (u == 0) {
         return 0;
     }
-    int left_sum=dfs(left_child[u]);
-    int right_sum =dfs(right_child[u]);
-    int cur=weight[u]+left_sum+right_sum;
-    if(cur==k)
+    ll left_sum = dfs(left_child[u]);
+    ll right_sum = dfs(right_child[u]);
+    ll cur = weight[u] + left_sum + right_sum;
+    if (cur == k)
         return 0;
     return cur;
 }
-
 
 int main() {
     ios::sync_with_stdio(false);
@@ -69,10 +68,9 @@ int main() {
             continue;
         }
 
-        if(dfs(root) == 0) {
+        if (dfs(root) == 0) {
             cout << "YES" << '\n';
-        }
-        else {
+        } else {
             cout << "NO" << '\n';
         }
     }

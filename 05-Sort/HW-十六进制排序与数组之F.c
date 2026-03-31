@@ -19,14 +19,14 @@ void radix_sort(char arr[][MAXK], int n, int k) {
         int cnt[16] = {0};  // 每次循环都重新创建并初始化
         for (i = 0; i < n; i++) {
             v = (arr[i][d] <= '9' ? arr[i][d] - '0' : arr[i][d] - 'A' + 10);
-            cnt[v]++;//统计出现的次数
+            cnt[v]++;  // 统计出现的次数
         }
         int pos[16];
         pos[0] = 0;
         for (i = 1; i < 16; i++) {
-            pos[i] = pos[i - 1] + cnt[i - 1];//根据出现的次数计算索引初始位置
+            pos[i] = pos[i - 1] + cnt[i - 1];  // 根据出现的次数计算索引初始位置
         }
-        for (i = 0; i < n; i++) {//生成排序后的索引序列
+        for (i = 0; i < n; i++) {  // 生成排序后的索引序列
             v = (arr[i][d] <= '9' ? arr[i][d] - '0' : arr[i][d] - 'A' + 10);
             idx[pos[v]++] = i;
         }

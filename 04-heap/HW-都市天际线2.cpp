@@ -1,5 +1,6 @@
 /*
- * 都市天际线（二）：给定建筑物数组和 k 次操作，每次拆除当前最矮建筑并将左右邻居高度合并，使用最小堆+双向链表优化
+ * 都市天际线（二）：给定建筑物数组和 k
+ * 次操作，每次拆除当前最矮建筑并将左右邻居高度合并，使用最小堆+双向链表优化
  */
 #include <iostream>
 #include <vector>
@@ -25,14 +26,13 @@ int main() {
     }
 
     // 最小堆
-    priority_queue<pair<long long, int>,vector<pair<long long, int>>,greater<>> heap;
+    priority_queue<pair<long long, int>, vector<pair<long long, int>>, greater<>> heap;
 
     // 读入
     for (int i = 1; i <= n; i++) {
         cin >> value[i];
         heap.emplace(value[i], i);
     }
-
 
     for (int i = 0; i < k; i++) {
         int id;
@@ -75,7 +75,7 @@ int main() {
     // 输出结果
     int current = next[0];  // 从第一个有效节点开始
     while (current <= n) {
-        cout << value[current]<< " ";
+        cout << value[current] << " ";
         current = next[current];
     }
 

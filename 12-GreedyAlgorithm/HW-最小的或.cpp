@@ -23,7 +23,8 @@ int main() {
         long long ans = 0;
         long long p = 1;
 
-        for (int i = 0; i < 60; i++) p *= 2;
+        for (int i = 0; i < 60; i++)
+            p *= 2;
 
         while (p > 0) {
             long long l = 0;
@@ -31,29 +32,23 @@ int main() {
             bool possible = true;
             long long checker = 1;
 
-
             for (int i = 0; i <= 61; i++) {
-
                 long long d = (sum / checker) % 2;
                 long long k = 0;
-
 
                 if (checker < p) {
                     k = n;
                 } else if (checker == p) {
                     k = 0;
                 } else {
-
-                if ((ans / checker) % 2 != 0) {
+                    if ((ans / checker) % 2 != 0) {
                         k = n;
                     } else {
                         k = 0;
                     }
                 }
 
-
                 long long nl = (l - d + 1) / 2;
-
 
                 long long num_r = r - d + k;
                 long long nr;
@@ -64,7 +59,8 @@ int main() {
                     nr = num_r / 2;
                 }
 
-                if (nl < 0) nl = 0;
+                if (nl < 0)
+                    nl = 0;
 
                 if (nl > nr) {
                     possible = false;
@@ -74,14 +70,15 @@ int main() {
                 l = nl;
                 r = nr;
 
+                if (sum < checker && l == 0)
+                    break;
 
-                if (sum < checker && l == 0) break;
-
-                if (i < 61) checker *= 2;
+                if (i < 61)
+                    checker *= 2;
             }
 
-
-            if (possible && l > 0) possible = false;
+            if (possible && l > 0)
+                possible = false;
 
             if (!possible) {
                 ans += p;

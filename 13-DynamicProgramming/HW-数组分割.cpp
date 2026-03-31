@@ -12,7 +12,7 @@ int main() {
     vector<int> arr;
     int a;
     int sum = 0;
-    while(cin >> a) {
+    while (cin >> a) {
         arr.push_back(a);
         sum += a;
     }

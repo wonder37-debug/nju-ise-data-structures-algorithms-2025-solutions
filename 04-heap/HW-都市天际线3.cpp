@@ -41,8 +41,7 @@ int main() {
             sumA -= A[idx];
             sumA += val;
             A[idx] = val;
-        }
-        else if (op == 2) {
+        } else if (op == 2) {
             int idx, val;
             cin >> idx >> val;
             sumM -= M[idx];
@@ -50,8 +49,7 @@ int main() {
             sumM += val;
             // 将新的消耗值添加到堆中
             pq.emplace(M[idx]);
-        }
-        else {
+        } else {
             int minM = pq.top();  // 堆顶获取最小消耗值
             long long cur = sumA;
 
@@ -63,15 +61,15 @@ int main() {
             if (minM >= 2) {
                 long long days = 0;
                 while (cur >= sumM) {
-                    cur = n + (cur - sumM) / minM;//总水量递推式：第二天的水量 = 水塔数 + (总水量 - 总消耗量) / 最小消耗值
+                    cur = n + (cur - sumM) / minM;  // 总水量递推式：第二天的水量 = 水塔数 + (总水量
+                                                    // - 总消耗量) / 最小消耗值
                     days++;
                 }
                 cout << days << "\n";
             } else {
-                if (sumM==n) {//所有的水塔都只消耗1，那么永远用不完
+                if (sumM == n) {  // 所有的水塔都只消耗1，那么永远用不完
                     cout << "-1\n";
-                }
-                else {//最小消耗值为1
+                } else {  // 最小消耗值为1
                     long long delta = sumM - n;
                     long long extra = cur - sumM;
                     long long add = extra / delta;

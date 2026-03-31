@@ -12,8 +12,8 @@ int main() {
     int n, m;
     cin >> n >> m;
 
-    unordered_map<ll,int> freq;
-    vector<pair<ll,ll>> x(n), y(m);
+    unordered_map<ll, int> freq;
+    vector<pair<ll, ll>> x(n), y(m);
 
     for (int i = 0; i < n; i++) {
         cin >> x[i].first >> x[i].second;
@@ -27,8 +27,7 @@ int main() {
         ll key = y[j].first * y[j].second;
         if (freq.contains(key)) {
             cnt += freq[key];
-            }
-
+        }
     }
 
     cout << cnt << '\n';

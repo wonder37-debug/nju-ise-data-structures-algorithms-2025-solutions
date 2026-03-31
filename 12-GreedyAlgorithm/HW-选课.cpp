@@ -34,7 +34,7 @@ int main() {
         b.push_back(w + 1);
 
         int a_idx = 0;
-        long long prev_bad = 0; // 上一个没课的位置，初始相当于 0
+        long long prev_bad = 0;  // 上一个没课的位置，初始相当于 0
 
         // 遍历每一个“墙”（必须没课的点）
         // 利用这些墙把时间轴切分成若干个安全的段 [L, R]
@@ -44,8 +44,8 @@ int main() {
 
             // 收集当前段 [L, R] 内的必须上课点
             vector<long long> current_segment_a;
-            while(a_idx < n && a[a_idx] <= R) {
-                if(a[a_idx] >= L) {
+            while (a_idx < n && a[a_idx] <= R) {
+                if (a[a_idx] >= L) {
                     current_segment_a.push_back(a[a_idx]);
                 }
                 a_idx++;
@@ -62,7 +62,7 @@ int main() {
             // 1. 贪心放置：存储每个课程的 [start, end] 以及它原本要覆盖的点
             vector<long long> interval_starts;
             vector<long long> interval_ends;
-            vector<long long> original_points; // 记录这节课是为了覆盖哪个点开的
+            vector<long long> original_points;  // 记录这节课是为了覆盖哪个点开的
 
             for (long long p : current_segment_a) {
                 // 如果当前点 p 还没被上一节课覆盖
@@ -104,7 +104,8 @@ int main() {
                 current_limit = interval_starts[i] - 1;
             }
 
-            if (!flag) break; // 如果某一段出问题，直接退出
+            if (!flag)
+                break;  // 如果某一段出问题，直接退出
 
             if (flag) {
                 total_time += (long long)interval_starts.size() * k;

@@ -9,7 +9,7 @@ struct DSU {
     int count;
 
     DSU(int n) {
-        count =n;
+        count = n;
         parent.resize(n + 1);
         for (int i = 1; i <= n; i++) {
             parent[i] = i;
@@ -34,7 +34,6 @@ struct DSU {
     }
 };
 
-
 int main() {
     int n, m;
     cin >> n >> m;
@@ -44,19 +43,18 @@ int main() {
         cin >> u >> v;
         dsu.unite(u, v);
     }
-    vector<int> un[n+1];
+    vector<vector<int>> un(n + 1);
     for (int i = 1; i <= n; i++) {
         un[dsu.find(i)].push_back(i);
     }
-    for(const vector<int>& a:un) {
-        if(!a.empty()) {
-            cout<<"{";
-            for(int i:a) {
-                cout<<i<<" ";
+    for (const vector<int>& a : un) {
+        if (!a.empty()) {
+            cout << "{";
+            for (int i : a) {
+                cout << i << " ";
             }
-            cout<<"}"<<endl;
+            cout << "}" << endl;
         }
     }
     return 0;
 }
-

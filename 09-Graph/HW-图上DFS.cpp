@@ -1,15 +1,14 @@
 /*
- * 图上 DFS 与连通性：使用并查集+DFS 判断有向图中每条边是否是桥（割边）
+ * 图上连通性：计算使无向图连通所需添加的最少边数（并查集）
  */
 #include <bits/stdc++.h>
 using namespace std;
-
 
 struct DSU {
     vector<int> parent;
     DSU(int n) {
         parent.resize(n + 1);
-        for(int i = 1; i <= n; i++) {
+        for (int i = 1; i <= n; i++) {
             parent[i] = i;
         }
     }
@@ -51,19 +50,14 @@ int main() {
         DSU dsu(n);
         int added_edges = 0;
 
-
         for (int i = 2; i <= n; i++) {
-
-
             for (int v : adj[i]) {
                 if (v < i) {
                     dsu.unite(i, v);
                 }
             }
 
-
             if (dsu.find(i) != dsu.find(1)) {
-
                 added_edges++;
                 dsu.unite(i, 1);
             }

@@ -1,5 +1,6 @@
 /*
- * 链 or 菊花（交互式图结构判断）：通过交互式查询 '?' 判断图是链（线性结构）还是菊花图（星形结构），最多查询 n+1 次
+ * 链 or 菊花（交互式图结构判断）：通过交互式查询 '?'
+ * 判断图是链（线性结构）还是菊花图（星形结构），最多查询 n+1 次
  */
 #include <bits/stdc++.h>
 using namespace std;
@@ -13,37 +14,37 @@ int query(int u, int v) {
 }
 
 void test(int n) {
-    int k=0;//统计边数
-    int a=0,b=0;
-    for (int i = 1; i <= n; i+=2) { // 每两个节点分组查询
-        int u=0,v=0;
+    int k = 0;  // 统计边数
+    int a = 0, b = 0;
+    for (int i = 1; i <= n; i += 2) {  // 每两个节点分组查询
+        int u = 0, v = 0;
         if (i + 1 <= n) {
-            u=i;
-            v=i+1;
+            u = i;
+            v = i + 1;
         }
-        if(query(u, v)) {
-            a=u;//记录第一个边
-            b=v;
+        if (query(u, v)) {
+            a = u;  // 记录第一个边
+            b = v;
             k++;
         }
 
-        if(k>=2) {//采样的边数大于2
+        if (k >= 2) {  // 采样的边数大于2
             cout << "! 1" << '\n';
             cout.flush();
             return;
         }
     }
 
-    //没有采样到边
+    // 没有采样到边
     if (k == 0) {
-        //如果节点个数是偶数，那么一定是链
+        // 如果节点个数是偶数，那么一定是链
         if (n % 2 == 0) {
             cout << "! 1\n";
             cout.flush();
             return;
         }
         // 如果节点个数是奇数，那么可能是菊花或者链
-        int center = n;//没有采样到的点是中心
+        int center = n;  // 没有采样到的点是中心
         int x = 1, y = 2, z = 3;
         int r1 = query(center, x);
         int r2 = query(center, y);
@@ -58,15 +59,15 @@ void test(int n) {
         return;
     }
 
-    //采样到一个边
+    // 采样到一个边
     int c = 1;
-    while (c == a || c == b) {//找到第三个点
+    while (c == a || c == b) {  // 找到第三个点
         c++;
     }
     int ra = query(a, c);
     int rb = query(b, c);
 
-    int potential_center ;
+    int potential_center;
     if (ra == 1 && rb == 0) {
         potential_center = a;
     } else if (ra == 0 && rb == 1) {

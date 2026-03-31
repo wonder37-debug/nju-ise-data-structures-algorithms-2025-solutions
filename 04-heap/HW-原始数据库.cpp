@@ -19,9 +19,9 @@ int main() {
         cin >> query[i];
     }
 
-    priority_queue<int> L; // 大根堆，存前x小
-    priority_queue<int, vector<int>, greater<> > R; // 小根堆，存剩余
-    int cur = 0; // 已经插入的元素个数
+    priority_queue<int> L;                           // 大根堆，存前x小
+    priority_queue<int, vector<int>, greater<> > R;  // 小根堆，存剩余
+    int cur = 0;                                     // 已经插入的元素个数
     int x = 0;
 
     for (int i = 1; i <= n; i++) {
@@ -45,5 +45,4 @@ int main() {
         }
         cout << L.top() << "\n";
     }
-
 }

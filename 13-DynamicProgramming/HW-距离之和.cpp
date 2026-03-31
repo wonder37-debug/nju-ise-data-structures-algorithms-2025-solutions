@@ -1,5 +1,6 @@
 /*
- * 距离之和（换根 DP）：在树中求每个节点到所有其他节点的距离之和，使用两次 DFS（换根 DP）实现 O(n) 时间复杂度
+ * 距离之和（换根 DP）：在树中求每个节点到所有其他节点的距离之和，使用两次 DFS（换根 DP）实现 O(n)
+ * 时间复杂度
  */
 #include <bits/stdc++.h>
 using namespace std;
@@ -35,7 +36,7 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
-    cin >> n ;
+    cin >> n;
 
     for (int i = 0; i < n - 1; i++) {
         int u, v;
@@ -49,7 +50,7 @@ int main() {
     dfs2(0, -1);
 
     for (int i = 0; i < n; i++) {
-        cout << ans[i] <<" ";
+        cout << ans[i] << " ";
     }
 
     return 0;

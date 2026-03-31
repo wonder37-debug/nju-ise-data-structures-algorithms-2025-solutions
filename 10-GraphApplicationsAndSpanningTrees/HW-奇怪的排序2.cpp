@@ -15,14 +15,14 @@ int main() {
 
     int T;
     cin >> T;
-    while(T--) {
+    while (T--) {
         int n, m;
         cin >> n >> m;
-        for(int i = 1; i <= n; i++) {
+        for (int i = 1; i <= n; i++) {
             adj[i].clear();
             in_degree[i] = 0;
         }
-        for(int i = 0; i < m; i++) {
+        for (int i = 0; i < m; i++) {
             int u, v;
             cin >> u >> v;
             adj[u].push_back(v);
@@ -30,27 +30,27 @@ int main() {
         }
         priority_queue<int, vector<int>, greater<int>> pq;
 
-        for(int i = 1; i <= n; i++) {
-            if(in_degree[i] == 0) {
+        for (int i = 1; i <= n; i++) {
+            if (in_degree[i] == 0) {
                 pq.push(i);
             }
         }
         vector<int> result;
 
-        while(!pq.empty()) {
+        while (!pq.empty()) {
             int u = pq.top();
             pq.pop();
             result.push_back(u);
 
-            for(int v : adj[u]) {
+            for (int v : adj[u]) {
                 in_degree[v]--;
-                if(in_degree[v] == 0) {
+                if (in_degree[v] == 0) {
                     pq.push(v);
                 }
             }
         }
 
-        for(int i : result) {
+        for (int i : result) {
             cout << i << " ";
         }
         cout << "\n";

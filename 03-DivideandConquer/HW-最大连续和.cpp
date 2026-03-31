@@ -4,10 +4,10 @@
 #include <iostream>
 #include <vector>
 #include <climits>
-#include<algorithm>
+#include <algorithm>
 using namespace std;
 
-long long crossSum(vector<long long> &a, int l, int mid, int r) {
+long long crossSum(vector<long long>& a, int l, int mid, int r) {
     long long sum = 0, leftMax = LLONG_MIN, rightMax = LLONG_MIN;
     for (int i = mid; i >= l; i--) {
         sum += a[i];
@@ -21,8 +21,9 @@ long long crossSum(vector<long long> &a, int l, int mid, int r) {
     return leftMax + rightMax;
 }
 
-long long maxSubArray(vector<long long> &a, int l, int r) {
-    if (l == r) return a[l];
+long long maxSubArray(vector<long long>& a, int l, int r) {
+    if (l == r)
+        return a[l];
     int mid = (l + r) / 2;
     long long leftAns = maxSubArray(a, l, mid);
     long long rightAns = maxSubArray(a, mid + 1, r);
@@ -39,7 +40,8 @@ int main() {
         int n;
         cin >> n;
         vector<long long> a(n);
-        for (int i = 0; i < n; i++) cin >> a[i];
+        for (int i = 0; i < n; i++)
+            cin >> a[i];
         cout << maxSubArray(a, 0, n - 1) << "\n";
     }
     return 0;

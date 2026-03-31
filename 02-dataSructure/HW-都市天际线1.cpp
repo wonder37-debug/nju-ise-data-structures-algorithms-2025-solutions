@@ -1,8 +1,8 @@
 /*
  * 都市天际线（一）：给定一排建筑物高度，从每栋楼向右看，统计能看到多少栋楼（只计算比自己矮或等高的）
  */
-#include<iostream>
-#include<vector>
+#include <iostream>
+#include <vector>
 using namespace std;
 
 int main() {
@@ -24,7 +24,6 @@ int main() {
         for (int i = 0; i < n; ++i) {
             long long max_height = 0;
             for (int j = i + 1; j < n; ++j) {
-
                 if (max_height <= min(buildings[i], buildings[j])) {
                     ans++;
                 }

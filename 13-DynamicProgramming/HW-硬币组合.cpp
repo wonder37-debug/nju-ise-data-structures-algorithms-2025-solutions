@@ -15,11 +15,11 @@ int main() {
         coins.push_back(coin);
     }
 
-    vector<int> dp(a+1, 0);
+    vector<int> dp(a + 1, 0);
     dp[0] = 1;
-    for (int c: coins) {
-        for (int i=c; i <= a; i++) {
-            dp[i]+=dp[i-c];
+    for (int c : coins) {
+        for (int i = c; i <= a; i++) {
+            dp[i] += dp[i - c];
         }
     }
     cout << dp[a] << '\n';

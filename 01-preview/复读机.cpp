@@ -10,7 +10,7 @@ int main() {
     for (int i = 0; i < n; i++) {
         int a;
         cin >> a;
-        cout << a<<endl;
+        cout << a << endl;
     }
     return 0;
 }

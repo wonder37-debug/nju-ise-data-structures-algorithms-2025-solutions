@@ -20,7 +20,8 @@ int main() {
     int T, a0, a1, a2, a3;
     cin >> T >> a0 >> a1 >> a2 >> a3;
 
-    for (int i = 0; i < 16; i++) dist[i] = INT_MAX;
+    for (int i = 0; i < 16; i++)
+        dist[i] = INT_MAX;
     dist[0] = 0;
 
     priority_queue<pair<int, int>, vector<pair<int, int>>, greater<pair<int, int>>> pq;
@@ -31,7 +32,8 @@ int main() {
         int u = pq.top().second;
         pq.pop();
 
-        if (d > dist[u]) continue;
+        if (d > dist[u])
+            continue;
 
         int ops1[] = {1, 2, 4, 8};
         for (int op : ops1) {
@@ -77,7 +79,8 @@ int main() {
 
     for (int mask = 1; mask < 65536; mask++) {
         for (int u = 0; u < 16; u++) {
-            if (dp[mask][u] == INT_MAX) continue;
+            if (dp[mask][u] == INT_MAX)
+                continue;
 
             for (int v = 0; v < 16; v++) {
                 if ((mask / p2[v]) % 2 == 0) {
@@ -100,10 +103,14 @@ int main() {
             string s1, s2;
             cin >> s1 >> s2;
             int val = 0;
-            if (s1[0] == '1') val += 8;
-            if (s1[1] == '1') val += 4;
-            if (s2[0] == '1') val += 2;
-            if (s2[1] == '1') val += 1;
+            if (s1[0] == '1')
+                val += 8;
+            if (s1[1] == '1')
+                val += 4;
+            if (s2[0] == '1')
+                val += 2;
+            if (s2[1] == '1')
+                val += 1;
 
             int target = 15 - val;
 

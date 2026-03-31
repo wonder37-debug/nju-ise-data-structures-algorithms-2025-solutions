@@ -1,5 +1,6 @@
 /*
- * 都市天际线（四）：在 M×N 的网格上选择信号基站位置，使得任意两个基站之间的高度差不小于 D，使用并查集+二分答案
+ * 都市天际线（四）：在 M×N 的网格上选择信号基站位置，使得任意两个基站之间的高度差不小于
+ * D，使用并查集+二分答案
  */
 #include <bits/stdc++.h>
 
@@ -13,17 +14,16 @@ struct DSU {
     vector<int> parent;
 
     DSU(int n) {
-    parent.resize(n);
-    for(int i = 0; i < n; i++) {
-        parent[i] = i;
+        parent.resize(n);
+        for (int i = 0; i < n; i++) {
+            parent[i] = i;
+        }
     }
-}
-
 
     int find(int i) {
         if (parent[i] == i)
             return i;
-        parent[i]=find(parent[i]);
+        parent[i] = find(parent[i]);
         return parent[i];
     }
 
@@ -36,9 +36,7 @@ struct DSU {
     }
 };
 
-int getID(int r, int c) {
-    return r * N + c;
-}
+int getID(int r, int c) { return r * N + c; }
 
 bool check(int D) {
     int total_cells = M * N;
@@ -46,20 +44,20 @@ bool check(int D) {
 
     for (int r = 0; r < M; ++r) {
         for (int c = 0; c < N; ++c) {
-        // 检查下方邻居
-        if (r + 1 < M) {
-            if (abs(altitude[r][c] - altitude[r + 1][c]) <= D) {
-                dsu.unite(getID(r, c), getID(r + 1, c));
+            // 检查下方邻居
+            if (r + 1 < M) {
+                if (abs(altitude[r][c] - altitude[r + 1][c]) <= D) {
+                    dsu.unite(getID(r, c), getID(r + 1, c));
+                }
             }
-        }
-        // 检查右侧邻居
-        if (c + 1 < N) {
-            if (abs(altitude[r][c] - altitude[r][c + 1]) <= D) {
-                dsu.unite(getID(r, c), getID(r, c + 1));
+            // 检查右侧邻居
+            if (c + 1 < N) {
+                if (abs(altitude[r][c] - altitude[r][c + 1]) <= D) {
+                    dsu.unite(getID(r, c), getID(r, c + 1));
+                }
             }
         }
     }
-}
 
     int first_spot_id = getID(spots[0].first, spots[0].second);
     int root = dsu.find(first_spot_id);
@@ -73,7 +71,6 @@ bool check(int D) {
 
     return true;
 }
-
 
 int main() {
     ios::sync_with_stdio(false);

@@ -1,5 +1,6 @@
 /*
- * 编辑距离（Edit Distance）：使用二维 DP 计算将字符串 s1 转换为 s2 所需的最少操作次数（插入、删除、替换）
+ * 编辑距离（Edit Distance）：使用二维 DP 计算将字符串 s1 转换为 s2
+ * 所需的最少操作次数（插入、删除、替换）
  */
 #include <bits/stdc++.h>
 using namespace std;

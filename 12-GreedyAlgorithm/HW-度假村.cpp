@@ -27,7 +27,7 @@ int main() {
 
         long long max_ans = 0;
         for (int k = 0; k <= n; k++) {
-            //枚举独居人数
+            // 枚举独居人数
             if (k > 0) {
                 current_sum += diffs[k - 1];
             }
@@ -35,7 +35,7 @@ int main() {
             if (k == n) {
                 possible = (2 * n - 1 <= m);
             } else if (k < n - 1 && n + k <= m) {
-                //一个人不能邻居
+                // 一个人不能邻居
                 possible = true;
             }
             if (possible) {

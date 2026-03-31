@@ -25,13 +25,13 @@ void siftDown(vector<int>& arr, int i, int size) {
 void heapSort(vector<int>& arr) {
     int n = arr.size();
     // 构建最大堆
-    for (int i = (n - 1) / 2; i >= 0; i--) {//从第一个非叶子节点开始调整
+    for (int i = (n - 1) / 2; i >= 0; i--) {  // 从第一个非叶子节点开始调整
         siftDown(arr, i, n);
     }
     // 排序过程
     for (int i = n - 1; i > 0; i--) {
-        swap(arr[0], arr[i]);//堆顶元素和最后一个元素交换位置
-        siftDown(arr, 0, i);//注意数组的大小已缩小
+        swap(arr[0], arr[i]);  // 堆顶元素和最后一个元素交换位置
+        siftDown(arr, 0, i);   // 注意数组的大小已缩小
     }
 }
 

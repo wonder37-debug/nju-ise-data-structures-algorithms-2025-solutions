@@ -7,9 +7,7 @@ using namespace std;
 struct Edge {
     int u, v;
     double w;
-    bool operator<(const Edge& other) const {
-        return w < other.w;
-    }
+    bool operator<(const Edge& other) const { return w < other.w; }
 };
 
 struct DSU {
@@ -17,11 +15,13 @@ struct DSU {
 
     DSU(int n) {
         parent.resize(n);
-        for (int i = 0; i < n; i++) parent[i] = i;
+        for (int i = 0; i < n; i++)
+            parent[i] = i;
     }
 
     int find(int x) {
-        if (parent[x] != x) parent[x] = find(parent[x]);
+        if (parent[x] != x)
+            parent[x] = find(parent[x]);
         return parent[x];
     }
 
@@ -50,8 +50,10 @@ int main() {
     vector<double> points_on_l1(n);
     vector<double> points_on_l2(m);
 
-    for (int i = 0; i < n; i++) cin >> points_on_l1[i];
-    for (int i = 0; i < m; i++) cin >> points_on_l2[i];
+    for (int i = 0; i < n; i++)
+        cin >> points_on_l1[i];
+    for (int i = 0; i < m; i++)
+        cin >> points_on_l2[i];
 
     sort(points_on_l1.begin(), points_on_l1.end());
     sort(points_on_l2.begin(), points_on_l2.end());
@@ -106,7 +108,8 @@ int main() {
         if (dsu.unite(edge.u, edge.v)) {
             total_cost += edge.w;
             edges_count++;
-            if (edges_count == n + m - 1) break;
+            if (edges_count == n + m - 1)
+                break;
         }
     }
 

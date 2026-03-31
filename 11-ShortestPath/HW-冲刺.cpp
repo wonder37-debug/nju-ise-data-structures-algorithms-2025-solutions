@@ -1,5 +1,6 @@
 /*
- * 冲刺：在二维平面上有 n 个检查点和起点终点，有两个不同速度，求从起点到终点的最短时间（Dijkstra 算法）
+ * 冲刺：在二维平面上有 n 个检查点和起点终点，有两个不同速度，求从起点到终点的最短时间（Dijkstra
+ * 算法）
  */
 #include <bits/stdc++.h>
 using namespace std;
@@ -8,9 +9,7 @@ struct Point {
     double x, y;
 };
 
-double get_dist(Point a, Point b) {
-    return sqrt(pow(a.x - b.x, 2) + pow(a.y - b.y, 2));
-}
+double get_dist(Point a, Point b) { return sqrt(pow(a.x - b.x, 2) + pow(a.y - b.y, 2)); }
 
 int main() {
     ios::sync_with_stdio(false);
@@ -45,7 +44,8 @@ int main() {
         visited[u] = true;
 
         for (int v = 0; v < total_nodes; v++) {
-            if (visited[v]) continue;
+            if (visited[v])
+                continue;
 
             double d = get_dist(p[u], p[v]);
             double cost = 0;

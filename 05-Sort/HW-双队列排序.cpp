@@ -15,12 +15,11 @@ int main() {
         cin >> a[i];
     }
 
-
     // (值, 原始下标)
     vector<pair<int, int> > tmp;
     for (int i = 0; i < n; ++i)
         tmp.emplace_back(a[i], i);
-    sort(tmp.begin(), tmp.end()); //排序
+    sort(tmp.begin(), tmp.end());  // 排序
 
     // 为每个原始数字分配排名（0到n-1）
     vector<int> rank(n);
@@ -33,7 +32,7 @@ int main() {
         A.emplace(a[i], rank[i]);
 
     vector<pair<char, char> > ops;
-    int bits = ceil(log2(n)); // 最多需要⌈log₂n⌉位
+    int bits = ceil(log2(n));  // 最多需要⌈log₂n⌉位
 
     // 按排名的二进制位进行基数排序
     for (int bit = 0; bit < bits; ++bit) {
@@ -63,7 +62,7 @@ int main() {
     }
 
     cout << ops.size() << '\n';
-    for (auto [from, to]: ops) {
+    for (auto [from, to] : ops) {
         cout << from << ' ' << to << '\n';
     }
 

@@ -53,11 +53,11 @@ int main() {
             }
         }
 
-        for ( auto p : equalities) {
+        for (auto p : equalities) {
             djs.merge(p.first, p.second);
         }
 
-        for ( auto p : inequalities) {
+        for (auto p : inequalities) {
             if (djs.find(p.first) == djs.find(p.second)) {
                 flag = false;
                 break;

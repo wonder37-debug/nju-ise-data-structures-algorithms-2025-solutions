@@ -1,7 +1,7 @@
 /*
  * 沙漠绿化：给定一张无向图和每条边的绿化费用，计算所有合法绿化方案的费用之积（模 998244353）
  */
-#include <bits/stdc++.h> // 引入所有标准库
+#include <bits/stdc++.h>  // 引入所有标准库
 using namespace std;
 
 // 我们的模数，所有答案都要和它取余
@@ -18,7 +18,7 @@ long long power(long long base, long long exp) {
     long long res = 1;  // 结果，从 1 开始
     base %= MOD;        // 确保 base 不会一开始就溢出
 
-    while (exp > 0) { // 只要指数还没用完
+    while (exp > 0) {  // 只要指数还没用完
         // 检查 exp 的二进制最后一位是不是 1
         if (exp % 2 == 1) {
             // 如果是 1，说明这一"位"的 base 是我们需要的，乘到结果上
@@ -55,7 +55,6 @@ long long total_edges_in_component_times_2;
 //    比如 {3, 3} 表示有两个长度为 3 的环
 vector<int> cycle_lengths;
 
-
 /**
  * @brief 深度优先搜索 (DFS) - 我们的核心！
  * * 目的：
@@ -80,9 +79,9 @@ void dfs(int u, int p, int d) {
 
     // 4. 遍历我的所有邻居 v
     for (int v : adj[u]) {
-
         // 4a. 如果邻居 v 是我的父节点 p，说明这是我刚来的路，跳过
-        if (v == p) continue;
+        if (v == p)
+            continue;
 
         // 4b. 如果邻居 v 已经被访问过了
         if (visited[v]) {
@@ -93,7 +92,7 @@ void dfs(int u, int p, int d) {
                 // 找到了！(u, v) 是一条“回边”
                 // 环的长度 = (u的深度) - (v的深度) + 1
                 int k = depth[u] - depth[v] + 1;
-                cycle_lengths.push_back(k); // 记录下这个环的长度
+                cycle_lengths.push_back(k);  // 记录下这个环的长度
             }
         }
         // 4c. 如果邻居 v 是个新地方
@@ -111,7 +110,7 @@ int main() {
     cin.tie(nullptr);
     cout.tie(nullptr);
 
-    int n, m; // n 个点, m 条边
+    int n, m;  // n 个点, m 条边
     cin >> n >> m;
 
     // --- 1. 准备工作 ---
@@ -124,8 +123,8 @@ int main() {
     for (int i = 0; i < m; i++) {
         int u, v;
         cin >> u >> v;
-        adj[u].push_back(v); // u 的邻居列表里加上 v
-        adj[v].push_back(u); // v 的邻居列表里加上 u
+        adj[u].push_back(v);  // u 的邻居列表里加上 v
+        adj[v].push_back(u);  // v 的邻居列表里加上 u
     }
 
     // --- 2. 核心逻辑 ---
@@ -135,16 +134,14 @@ int main() {
 
     // 遍历 1 到 n 的所有节点
     for (int i = 1; i <= n; ++i) {
-
         // 如果 i 节点还没被访问过，说明我们发现了一个“新大陆”
         // 这个“新大陆”就是一个独立的连通块
         if (!visited[i]) {
-
             // --- 2a. 分析这个新连通块 ---
 
             // 重置计数器
             total_edges_in_component_times_2 = 0;
-            cycle_lengths.clear(); // 清空上一轮的环
+            cycle_lengths.clear();  // 清空上一轮的环
 
             // 从 i 节点开始 DFS，(父节点设为0，深度从1开始)
             // 运行完后，total_edges... 和 cycle_lengths 会被填满

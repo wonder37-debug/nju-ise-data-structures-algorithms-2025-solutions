@@ -4,7 +4,6 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-
 bool test() {
     int n, m;
     cin >> n >> m;
@@ -18,24 +17,24 @@ bool test() {
         for (int j = 1; j <= m; j++) {
             int color;
             cin >> color;
-            if (!possible) continue;
+            if (!possible)
+                continue;
 
             int row = i;
             int col = n + j;
             if (color == row) {
                 adj[col].push_back(row);
                 in_degree[row]++;
-            }
-            else if (color == col) {
+            } else if (color == col) {
                 adj[row].push_back(col);
                 in_degree[col]++;
-            }
-            else {
+            } else {
                 possible = false;
             }
         }
     }
-    if (!possible) return false;
+    if (!possible)
+        return false;
 
     queue<int> q;
     for (int i = 1; i <= total_nodes; i++) {
