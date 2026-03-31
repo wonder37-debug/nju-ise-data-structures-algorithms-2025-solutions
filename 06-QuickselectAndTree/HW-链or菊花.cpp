@@ -1,3 +1,6 @@
+/*
+ * 链 or 菊花（交互式图结构判断）：通过交互式查询 '?' 判断图是链（线性结构）还是菊花图（星形结构），最多查询 n+1 次
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

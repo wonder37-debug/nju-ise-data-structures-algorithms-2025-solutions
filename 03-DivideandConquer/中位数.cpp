@@ -1,3 +1,6 @@
+/*
+ * 两个有序数组的中位数：在 O(log(min(m,n))) 时间内找到两个有序数组的中位数，使用二分搜索法
+ */
 #include <iostream>
 #include <algorithm>
 #include <vector>

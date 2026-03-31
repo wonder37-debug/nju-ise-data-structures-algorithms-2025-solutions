@@ -1,3 +1,6 @@
+/*
+ * 最小堆操作：实现支持 push、pop、top 操作的最小堆，并维护已删除元素的记录
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

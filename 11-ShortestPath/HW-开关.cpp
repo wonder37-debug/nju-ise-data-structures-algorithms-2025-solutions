@@ -1,3 +1,6 @@
+/*
+ * 开关问题：4 个开关分别控制 4 盏灯，使用 Dijkstra + 状态压缩 DP 求从初始状态到目标状态的最小花费
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

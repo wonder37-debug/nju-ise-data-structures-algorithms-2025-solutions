@@ -1,3 +1,6 @@
+/*
+ * 宇宙飞船：每艘飞船有编号和载客量，找到编号最小的飞船使得前后载客量之差最小（接近总载客量的一半）
+ */
 #include<bits/stdc++.h>
 using namespace std;
 #define ll long long

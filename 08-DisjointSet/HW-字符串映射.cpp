@@ -1,3 +1,6 @@
+/*
+ * 字符串映射：给定三个字符串 s1, s2, s3，使用并查集判断 s3 是否可以由 s1 映射得到
+ */
 #include<bits/stdc++.h>
 using namespace std;
 

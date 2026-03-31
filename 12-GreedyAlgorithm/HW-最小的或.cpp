@@ -1,3 +1,6 @@
+/*
+ * 最小的或：给定 n 个非负整数，计算不能由这些数的任意子集按位或得到的非负整数之和，逐位贪心判断
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

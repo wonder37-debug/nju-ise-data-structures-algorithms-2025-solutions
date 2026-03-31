@@ -1,3 +1,6 @@
+/*
+ * L 型骨牌覆盖：用分治法将 2^k × 2^k 的棋盘（去掉一个特殊格）用 L 型骨牌完全覆盖，输出覆盖方案
+ */
 #include <iostream>
 #include <vector>
 #include <cmath>

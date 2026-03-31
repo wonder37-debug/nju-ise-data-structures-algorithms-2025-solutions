@@ -1,3 +1,6 @@
+/*
+ * 卡牌游戏：使用 Floyd-Warshall 算法求全源最短路，统计距离恰好为 d 的节点对数量
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

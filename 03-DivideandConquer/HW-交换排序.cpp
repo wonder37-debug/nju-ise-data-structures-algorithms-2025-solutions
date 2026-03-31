@@ -1,3 +1,6 @@
+/*
+ * 交换排序：通过归并排序统计逆序对数量（即最少交换次数），使数组变为非递减序
+ */
 #include <iostream>
 #include <vector>
 #define MAX 200001

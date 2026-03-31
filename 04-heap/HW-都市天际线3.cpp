@@ -1,3 +1,6 @@
+/*
+ * 都市天际线（三）：维护建筑物收益和消耗，使用最小堆支持单点修改收益和查询最小收益与总消耗之差
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

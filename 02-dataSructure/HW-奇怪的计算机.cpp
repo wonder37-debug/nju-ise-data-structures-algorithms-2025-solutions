@@ -1,3 +1,6 @@
+/*
+ * 奇怪的计算机：模拟一台只支持 echo（输出字符）和 cp（复制粘贴历史指令）两种操作的计算机，执行 k 条指令后输出结果
+ */
 #include <iostream>
 #include<string>
 #include <cmath>

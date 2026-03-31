@@ -1,3 +1,6 @@
+/*
+ * 都市天际线（二）：给定建筑物数组和 k 次操作，每次拆除当前最矮建筑并将左右邻居高度合并，使用最小堆+双向链表优化
+ */
 #include <iostream>
 #include <vector>
 #include <queue>

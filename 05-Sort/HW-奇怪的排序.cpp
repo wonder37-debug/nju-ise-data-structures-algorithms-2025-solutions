@@ -1,3 +1,6 @@
+/*
+ * 奇怪的排序（交互式归并排序）：通过向评测器发送比较请求 '?' 来排序，不能直接比较两个数的大小，需 O(n log n) 次比较完成排序
+ */
 #include <bits/stdc++.h>
 using namespace std;
 typedef unsigned long long ll;

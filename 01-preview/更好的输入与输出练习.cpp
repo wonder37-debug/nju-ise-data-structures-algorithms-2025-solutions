@@ -1,3 +1,6 @@
+/*
+ * IO 优化练习：使用 ios::sync_with_stdio(false) 加速输入输出，累加并输出前缀和
+ */
 //
 // Created by 29368 on 25-9-6.
 

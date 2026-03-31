@@ -1,3 +1,6 @@
+/*
+ * 顺序表的实现：包含初始化、尾插、按位插入、按值查找、按位删除、打印等基本操作
+ */
 #include<iostream>
 
 using namespace std;

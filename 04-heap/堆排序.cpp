@@ -1,3 +1,6 @@
+/*
+ * 堆排序（Heap Sort）：先建最大堆，再反复取堆顶放到末尾，实现原地升序排序
+ */
 #include <iostream>
 #include <vector>
 using namespace std;

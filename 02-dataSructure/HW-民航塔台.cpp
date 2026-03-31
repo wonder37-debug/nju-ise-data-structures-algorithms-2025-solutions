@@ -1,3 +1,6 @@
+/*
+ * 民航塔台：模拟机场航班队列，支持入队（Addplanes）和起飞（fly）操作，队列满输出 full，空输出 empty
+ */
 #include <iostream>
 #include <string>
 #include <queue>   // 1. 包含 queue 头文件

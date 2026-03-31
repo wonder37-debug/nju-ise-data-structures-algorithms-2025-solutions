@@ -1,3 +1,6 @@
+/*
+ * 奇怪的排序（二）：使用优先队列优化的拓扑排序（字典序最小），对有向无环图进行排序
+ */
 #include <bits/stdc++.h>
 using namespace std;
 const int MAXN = 1000005;

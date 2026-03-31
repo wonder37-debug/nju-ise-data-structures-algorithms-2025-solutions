@@ -1,3 +1,6 @@
+/*
+ * 二分搜索（Binary Search）：递归实现在有序数组中查找目标值，返回其下标
+ */
 #include <iostream>
 #include <algorithm>
 #include <vector>

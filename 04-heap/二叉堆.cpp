@@ -1,3 +1,6 @@
+/*
+ * 二叉堆（最小堆）的简化实现：包含 sift_up、sift_down、push、pop、top、empty、size 等操作
+ */
 #include <iostream>
 #include <functional>
 using namespace std;

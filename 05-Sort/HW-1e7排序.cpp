@@ -1,3 +1,6 @@
+/*
+ * 千万级数据排序：对 n 个 [0, 100000) 范围的随机数进行计数排序，并计算排序后的特征值（模 998244353）
+ */
 #include <bits/stdc++.h>
 #include <random>
 using namespace std;

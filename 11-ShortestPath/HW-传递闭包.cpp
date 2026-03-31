@@ -1,3 +1,6 @@
+/*
+ * 传递闭包：使用 bitset 优化的 Floyd 算法计算有向图的传递闭包矩阵，输出可达节点对的奇偶性
+ */
 #include <bits/stdc++.h> // 包含了 <bitset>
 #include <random>
 using namespace std;

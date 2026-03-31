@@ -1,3 +1,6 @@
+/*
+ * 都市天际线（四）：在 M×N 的网格上选择信号基站位置，使得任意两个基站之间的高度差不小于 D，使用并查集+二分答案
+ */
 #include <bits/stdc++.h>
 
 using namespace std;

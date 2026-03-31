@@ -1,3 +1,6 @@
+/*
+ * 平面最小生成树：给定 x 轴上的点和 y 轴上的点，构造完全图并求最小生成树（Kruskal 算法）
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

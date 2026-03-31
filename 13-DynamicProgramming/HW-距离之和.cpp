@@ -1,3 +1,6 @@
+/*
+ * 距离之和（换根 DP）：在树中求每个节点到所有其他节点的距离之和，使用两次 DFS（换根 DP）实现 O(n) 时间复杂度
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

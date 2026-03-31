@@ -1,3 +1,6 @@
+/*
+ * 硬币组合（Coin Change）：给定目标和多种面额硬币，计算凑出目标金额的组合数（完全背包 DP）
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

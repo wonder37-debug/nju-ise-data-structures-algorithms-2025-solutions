@@ -1,3 +1,6 @@
+/*
+ * 最大连续子数组和：分治法求解，分别计算左半、右半和跨越中点的最大和，取三者最大值
+ */
 #include <iostream>
 #include <vector>
 #include <climits>

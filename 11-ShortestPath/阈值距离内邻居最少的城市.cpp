@@ -1,3 +1,6 @@
+/*
+ * 阈值距离内邻居最少的城市：使用 Floyd-Warshall 算法求全源最短路，再统计每个节点在阈值距离内的邻居数
+ */
 #include<bits/stdc++.h>
 using namespace std;
 

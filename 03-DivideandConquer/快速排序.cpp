@@ -1,3 +1,6 @@
+/*
+ * 快速排序（Quick Sort）：使用左右指针交换法实现 Hoare 分区方案的快速排序
+ */
 #include <iostream>
 #include <vector>
 using namespace std;

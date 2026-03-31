@@ -1,3 +1,6 @@
+/*
+ * 最小公倍数与最小生成树：在 [l, r] 范围内的整数构成的完全图中，边权为 lcm(u,v)，求最小生成树的总权值（Kruskal 算法）
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

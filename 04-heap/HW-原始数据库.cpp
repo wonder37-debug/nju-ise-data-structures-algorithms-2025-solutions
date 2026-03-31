@@ -1,3 +1,6 @@
+/*
+ * 原始数据库：使用双堆（大根堆+小根堆）维护动态中位数，支持在线查询第 x 小的元素
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

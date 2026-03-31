@@ -1,3 +1,6 @@
+/*
+ * 计数排序（Counting Sort）：对 0~1000 范围内的整数进行线性时间排序
+ */
 #include<bits/stdc++.h>
 using namespace std;
 

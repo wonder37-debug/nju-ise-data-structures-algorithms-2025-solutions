@@ -1,3 +1,6 @@
+/*
+ * 修剪树木：给定一棵二叉树，每棵子树有权值，找到并剪除权值之和等于 k 的所有子树
+ */
 #include <bits/stdc++.h>
 #define ll long long
 using namespace std;

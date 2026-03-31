@@ -1,3 +1,6 @@
+/*
+ * 图上的环检测：使用并查集（Union-Find）检测无向图中是否存在环，并统计所有环的边
+ */
 #include <bits/stdc++.h> // 引入所有标准库
 using namespace std;
 

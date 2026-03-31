@@ -1,3 +1,6 @@
+/*
+ * 冲刺：在二维平面上有 n 个检查点和起点终点，有两个不同速度，求从起点到终点的最短时间（Dijkstra 算法）
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

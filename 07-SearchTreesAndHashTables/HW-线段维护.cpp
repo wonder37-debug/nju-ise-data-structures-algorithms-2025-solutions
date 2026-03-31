@@ -1,3 +1,6 @@
+/*
+ * 线段维护：使用 std::set 维护互不相交的线段集合，支持添加线段（自动合并重叠部分）和查询区间内线段数量
+ */
 #include<bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,6 @@
+/*
+ * 图上 DFS 与连通性：使用并查集+DFS 判断有向图中每条边是否是桥（割边）
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

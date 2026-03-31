@@ -1,3 +1,6 @@
+/*
+ * 链表的实现：包含头插法、尾插法、按位插入、按值查找、删除节点、反转链表等操作
+ */
 #include <iostream>
 using namespace std;
 typedef int ElemType;

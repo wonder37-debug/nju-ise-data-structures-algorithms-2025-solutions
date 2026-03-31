@@ -1,3 +1,6 @@
+/*
+ * 二分二叉树（交互式二叉搜索树）：在二叉搜索树中通过交互式查询找到树中的最大值，使用 DFS 策略遍历所有可能路径
+ */
 #include<bits/stdc++.h>
 using namespace std;
 

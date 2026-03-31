@@ -1,3 +1,6 @@
+/*
+ * 连通分量计数：使用并查集统计无向图中的连通分量数量
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

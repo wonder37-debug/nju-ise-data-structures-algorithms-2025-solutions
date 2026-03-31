@@ -1,3 +1,6 @@
+/*
+ * 度假村：安排独居和合住旅客使得收益最大，贪心枚举独居人数并排序差值
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

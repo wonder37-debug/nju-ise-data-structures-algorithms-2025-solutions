@@ -1,3 +1,6 @@
+/*
+ * 选课问题：在时间轴上安排 k 时长的课程，需覆盖所有必选时间点并避开禁选点，贪心放置+倒序修正
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

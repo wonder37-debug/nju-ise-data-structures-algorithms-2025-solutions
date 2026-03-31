@@ -1,3 +1,6 @@
+/*
+ * 复读机：输入 n 个整数，依次输出每个数
+ */
 #include <iostream>
 using namespace std;
 

@@ -1,3 +1,6 @@
+/*
+ * 相遇问题：给定两组点的坐标，使用哈希表统计两组中坐标乘积相同的点对数量
+ */
 #include <bits/stdc++.h>
 using namespace std;
 #define ll long long

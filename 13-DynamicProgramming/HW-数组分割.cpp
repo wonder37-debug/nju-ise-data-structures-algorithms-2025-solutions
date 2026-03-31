@@ -1,3 +1,6 @@
+/*
+ * 数组分割（Partition Equal Subset Sum）：判断数组能否分割成两个和相等的子集，使用 0-1 背包 DP
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

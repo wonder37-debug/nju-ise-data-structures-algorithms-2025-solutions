@@ -1,3 +1,6 @@
+/*
+ * 集合的实现：手写开放寻址法哈希表，支持 insert、find、erase、size 操作
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

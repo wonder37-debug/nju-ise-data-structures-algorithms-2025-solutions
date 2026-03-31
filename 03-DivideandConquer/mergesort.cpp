@@ -1,3 +1,6 @@
+/*
+ * 归并排序（Merge Sort）：分治法经典实现，递归拆分后合并有序子数组
+ */
 #include <iostream>
 #include <vector>
 using namespace std;

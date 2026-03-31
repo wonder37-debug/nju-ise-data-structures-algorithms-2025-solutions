@@ -1,3 +1,6 @@
+/*
+ * 双队列排序（基数排序模拟）：仅使用两个队列和旋转操作，模拟基数排序实现升序排序
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

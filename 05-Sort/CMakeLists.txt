@@ -1,5 +1,0 @@
-add_executable(05-oddSort HW-奇怪的排序.cpp)
-add_executable(05-1e7 HW-1e7排序.cpp)
-add_executable(05-HexSort-F HW-十六进制排序与数组之F.c)
-add_executable(05-DualQueueSort HW-双队列排序.cpp)
-add_executable(05-countingSort 计数排序.cpp)

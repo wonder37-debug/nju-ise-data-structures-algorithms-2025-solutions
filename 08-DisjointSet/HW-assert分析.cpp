@@ -1,3 +1,6 @@
+/*
+ * assert 分析：给定一组相等和不等约束，使用并查集判断约束集合是否存在矛盾
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

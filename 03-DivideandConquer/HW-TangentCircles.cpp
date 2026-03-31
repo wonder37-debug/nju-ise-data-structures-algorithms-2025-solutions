@@ -1,3 +1,6 @@
+/*
+ * 切线圆问题：给定 n 个点的坐标（均在 x 轴上方），用二分法求能覆盖所有点的最小圆的半径
+ */
 #include <iostream>
 #include <vector>
 #include <cmath>

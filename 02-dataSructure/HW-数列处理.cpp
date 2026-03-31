@@ -1,3 +1,6 @@
+/*
+ * 数列处理：对链表执行 q 轮操作，每轮遍历前 k 个元素，奇数位置删除，偶数位置移到链表头部
+ */
 #include <iostream>
 #include <list>
 using namespace std;

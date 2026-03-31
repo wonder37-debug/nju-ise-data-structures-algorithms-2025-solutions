@@ -1,3 +1,6 @@
+/*
+ * 小游戏：给定 n×m 的颜色矩阵，判断是否可以通过消除行/列操作清空矩阵，使用拓扑排序判断
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

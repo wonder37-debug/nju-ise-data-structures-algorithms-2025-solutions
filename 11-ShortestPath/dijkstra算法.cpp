@@ -1,3 +1,6 @@
+/*
+ * Dijkstra 最短路算法：使用优先队列优化的 Dijkstra 算法，求单源最短路径
+ */
 #include<bits/stdc++.h>
 using namespace std;
 

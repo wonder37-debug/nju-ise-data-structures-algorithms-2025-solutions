@@ -1,3 +1,6 @@
+/*
+ * 灯带：对排序后的灯带从左到右贪心扫描，每个未覆盖的灯作为新段起点，统计最少需要的段数
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

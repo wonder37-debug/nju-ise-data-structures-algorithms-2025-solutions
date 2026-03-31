@@ -1,3 +1,6 @@
+/*
+ * 快速选择求 TopK：基于随机化 partition 的快速选择算法，找出数组中第 k 大的元素
+ */
 #include <algorithm>
 #include <iostream>
 #include <vector>

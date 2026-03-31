@@ -1,3 +1,6 @@
+/*
+ * DFS 和 BFS 的实现：在邻接表表示的图上实现递归 DFS、迭代栈 DFS 和队列 BFS 三种遍历方式
+ */
 #include <bits/stdc++.h>
 using namespace std;
 
